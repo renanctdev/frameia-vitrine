@@ -70,9 +70,11 @@ O FrameIA foi o projeto em que mais aprendi fora do curso.
 
 O FrameIA teve várias versões e várias telas. Comecei no Google AI Studio, depois passei para o Cursor, e refiz muita coisa no caminho. Se começasse de novo, eu desenharia todas as telas primeiro, pensando no celular desde o início, e só depois montaria o sistema.
 
-## Onde entra a IA no desenvolvimento
+## Como desenvolvi
 
-A ideia e o design de algumas telas, feito no Figma, são meus. O resto do desenvolvimento foi feito quase todo por IA, primeiro no Google AI Studio e depois no Cursor.
+Desenvolvi o FrameIA com ferramentas de IA desde o começo. A primeira versão saiu no Google AI Studio, depois levei o projeto para o Cursor e, mais recentemente, passei a trabalhar numa IDE com outras ferramentas de IA, de um jeito mais organizado: código versionado no Git, testes automáticos e auditorias de segurança antes de lançar.
+
+A ideia, o design das telas no Figma e as decisões do produto são meus: trocar o Mercado Pago pelo Stripe, mover a geração de imagem para uma Edge Function quando a Netlify não aguentava o tempo de resposta, e levar o app para testar com lojistas antes de pensar em vender.
 
 ## Contato
 
