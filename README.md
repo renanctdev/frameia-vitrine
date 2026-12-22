@@ -46,7 +46,7 @@ React 18, TypeScript e Vite no navegador. Supabase para banco (Postgres), login 
 
 ## Status
 
-O FrameIA está no ar, com domínio e hospedagem próprios, e ainda não tem clientes pagantes.
+O site do FrameIA está no ar, com domínio e hospedagem próprios, mas a geração de fotos está pausada por enquanto. Ele ainda não tem clientes pagantes.
 
 Antes de vender, eu e meu sócio fomos testar com lojistas num shopping de Uberlândia. A gente estava nervoso. Entrávamos em lojas de moda feminina, masculina e mista, perguntávamos se podíamos testar um aplicativo que estávamos desenvolvendo, explicávamos a ideia e gerávamos a foto ali, na frente deles. Fomos bem recebidos em todas. Numa loja de uma marca esportiva grande o pessoal ficou impressionado com o resultado, numa loja feminina as vendedoras gostaram muito, e numa loja local o dono estava presente e testou o app no próprio celular.
 
