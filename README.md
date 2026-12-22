@@ -6,6 +6,24 @@ Estúdio de fotos de moda com IA, direto no navegador. O código é privado. Est
 
 A pessoa envia o cenário e as peças de roupa, descreve o modelo (gênero, pose, enquadramento) e recebe uma foto gerada por IA, em até 4K. Tem também uma ferramenta que lê uma foto de referência e devolve a pose e o enquadramento para reaplicar em outra foto. As imagens ficam numa biblioteca por usuário, e o acesso é por assinatura, com créditos por plano.
 
+## Telas
+
+**Criação.** De um lado ficam o cenário e as peças, no meio a configuração, e a foto aparece no preview.
+
+![Tela de criação, com os campos de cenário, vestuário, proporção, resolução, modelo e prompt](telas/criacao.jpg)
+
+**Biblioteca.** As fotos que gerei testando o app.
+
+![Biblioteca com quatro fotos de modelos geradas no app](telas/biblioteca.jpg)
+
+**Foto aberta.** Daqui dá para fixar, apagar ou baixar.
+
+![Foto gerada de um homem de camisa polo azul numa calçada, aberta em tamanho maior](telas/foto-gerada.jpg)
+
+**Referência de pose.** Lê uma foto e devolve a pose e a câmera.
+
+![Tela de referência de pose, com o envio da foto e os campos de pose e câmera](telas/extrair-pose.jpg)
+
 ## Por que fiz
 
 Andando com a minha mãe pelo centro de Uberlândia e de outras cidades, eu ouvia as pessoas dizerem nas lojas de roupa que uma coisa é a roupa no cabide e outra é a roupa no corpo. Na internet era igual: as lojas com mais seguidores postavam fotos com modelo ou com a roupa no manequim, e não a roupa dobrada em cima de uma mesa. Pesquisei e confirmei que isso acontecia mesmo.
